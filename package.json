@@ -1,7 +1,7 @@
 {
   "name": "php-version-action",
   "description": "PHP version action",
-  "version": "v1.0.0",
+  "version": "v1.3.4",
   "author": "Antoine Froger",
   "type": "module",
   "repository": {
@@ -36,34 +36,34 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^3.0.0",
-    "semver": "^7.7.4"
+    "@actions/core": "^3.0.1",
+    "semver": "^7.8.5"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.4",
+    "@eslint/eslintrc": "^3.3.6",
     "@eslint/js": "^10.0.1",
     "@github/local-action": "^7.0.1",
-    "@jest/globals": "^30.2.0",
-    "@rollup/plugin-commonjs": "^29.0.1",
+    "@jest/globals": "^30.4.1",
+    "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.0",
     "@types/jest": "^30.0.0",
     "@types/semver": "^7.7.1",
-    "@typescript-eslint/eslint-plugin": "^8.56.1",
+    "@typescript-eslint/eslint-plugin": "^8.65.0",
     "@typescript-eslint/parser": "^8.48.0",
-    "eslint": "^10.0.2",
+    "eslint": "^10.8.0",
     "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-jest": "^29.15.0",
-    "eslint-plugin-prettier": "^5.5.5",
-    "globals": "^17.4.0",
-    "jest": "^30.2.0",
+    "eslint-plugin-jest": "^29.16.0",
+    "eslint-plugin-prettier": "^5.5.6",
+    "globals": "^17.8.0",
+    "jest": "^30.4.2",
     "make-coverage-badge": "^1.2.0",
-    "prettier": "^3.8.1",
-    "prettier-eslint": "^16.4.2",
-    "rollup": "^4.59.0",
-    "ts-jest": "^29.4.6",
+    "prettier": "^3.9.6",
+    "prettier-eslint": "^17.1.1",
+    "rollup": "^4.62.3",
+    "ts-jest": "^29.4.12",
     "ts-jest-resolver": "^2.0.1",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   },
   "overrides": {
     "js-yaml": "^4.1.1",
@@ -73,6 +73,7 @@
     },
     "rimraf": {
       "glob": "7.2.3"
-    }
+    },
+    "undici": "^6.24.0"
   }
 }
